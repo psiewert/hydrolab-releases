@@ -1,0 +1,1483 @@
+{
+ "format": "hydrolab-wiring-components",
+ "version": 1,
+ "published": "2026-11-29",
+ "connector_parts": [
+  {
+   "family": "Molex MX123",
+   "part": "Molex 34576-0703",
+   "pins": 56,
+   "gender": "Receptacle",
+   "mate": "",
+   "note": "",
+   "builtin": false,
+   "mate_note": ""
+  }
+ ],
+ "connector_pictures": {},
+ "components": [
+  {
+   "id": "5cecec148a",
+   "name": "Fort Robotics VSC",
+   "kind": "Controller / ECU",
+   "connectors": [
+    {
+     "id": "8bcaed1a69",
+     "name": "MIL-DTL-38999",
+     "family": "MIL-DTL",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "A",
+       "signal": "MasterEnable0_COM",
+       "function": "Master Enable 0 common",
+       "bus": ""
+      },
+      {
+       "cavity": "B",
+       "signal": "NA",
+       "function": "Reserved. Do Not Connect.",
+       "bus": ""
+      },
+      {
+       "cavity": "C",
+       "signal": "Estop_In_0",
+       "function": "Estop loop input 0",
+       "bus": ""
+      },
+      {
+       "cavity": "D",
+       "signal": "Estop_In_1",
+       "function": "Estop loop input 1",
+       "bus": ""
+      },
+      {
+       "cavity": "E",
+       "signal": "LED0",
+       "function": "Status LED output. Refer to red LED behavior in user manual.",
+       "bus": ""
+      },
+      {
+       "cavity": "F",
+       "signal": "CAN_L",
+       "function": "CAN low data interface",
+       "bus": ""
+      },
+      {
+       "cavity": "G",
+       "signal": "CAN_H",
+       "function": "CAN high data interface",
+       "bus": ""
+      },
+      {
+       "cavity": "H",
+       "signal": "MasterEnable1_COM",
+       "function": "Master Enable 1 common",
+       "bus": ""
+      },
+      {
+       "cavity": "J",
+       "signal": "RS-232_TX",
+       "function": "RS-232 transmit data interface",
+       "bus": ""
+      },
+      {
+       "cavity": "K",
+       "signal": "RS-232_RX",
+       "function": "RS-232 receive data interface",
+       "bus": ""
+      },
+      {
+       "cavity": "L",
+       "signal": "Estop_Out_0",
+       "function": "Estop 0 loop output. Connect to Estop In 0 through one or more normally closed emergency stop switches.",
+       "bus": ""
+      },
+      {
+       "cavity": "M",
+       "signal": "Estop_Out_1",
+       "function": "Estop 1 loop output. Connect to Estop In 1 through one or more normally closed emergency stop switches.",
+       "bus": ""
+      },
+      {
+       "cavity": "N",
+       "signal": "MasterEnable1_NO",
+       "function": "Normally open MasterEnable0 contact, de-asserted = open = active estop condition, asserted = closed (pulled low) = no estop condition",
+       "bus": ""
+      },
+      {
+       "cavity": "P",
+       "signal": "LED1",
+       "function": "Status LED output. Refer to green LED behavior in user manual.",
+       "bus": ""
+      },
+      {
+       "cavity": "R",
+       "signal": "RS-485_P",
+       "function": "Reserved for future use. Do Not Connect.",
+       "bus": ""
+      },
+      {
+       "cavity": "S",
+       "signal": "MasterEnable0_NO",
+       "function": "Normally open system enable output, de-asserted = open = active estop condition, asserted = closed (pulled low) = no estop condition (run)",
+       "bus": ""
+      },
+      {
+       "cavity": "T",
+       "signal": "RS-485_N",
+       "function": "Reserved for future use. Do Not Connect.",
+       "bus": ""
+      },
+      {
+       "cavity": "U",
+       "signal": "PVin",
+       "function": "Power input",
+       "bus": ""
+      },
+      {
+       "cavity": "V",
+       "signal": "GND",
+       "function": "",
+       "bus": ""
+      }
+     ],
+     "part": "MIL-DTL-38999",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "",
+   "location": ""
+  },
+  {
+   "id": "8b697e33f4",
+   "name": "IQAN G12 Bluetooth Adapter",
+   "kind": "Sensor",
+   "connectors": [
+    {
+     "id": "aa26a8263c",
+     "name": "J1",
+     "family": "Deutsch DT",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "-BAT, 12V",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "+BAT, 12V",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "CAN_L",
+       "function": "CAN low",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "CAN_H",
+       "function": "CAN high",
+       "bus": ""
+      }
+     ],
+     "part": "DT04-4P",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "",
+   "location": ""
+  },
+  {
+   "id": "48e5232131",
+   "name": "IQAN MC43",
+   "kind": "Controller / ECU",
+   "connectors": [
+    {
+     "id": "dfd8b17c1c",
+     "name": "C1",
+     "family": "Molex MX123",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "CAN_L_1",
+       "function": "CAN low, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "CAN_L_2",
+       "function": "CAN low, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "CAN_L_3",
+       "function": "CAN low, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "ADDR_L",
+       "function": "IdTag, low side",
+       "bus": ""
+      },
+      {
+       "cavity": "5",
+       "signal": "NC",
+       "function": "No connect",
+       "bus": ""
+      },
+      {
+       "cavity": "6",
+       "signal": "NC",
+       "function": "No connect",
+       "bus": ""
+      },
+      {
+       "cavity": "7",
+       "signal": "VREF+_A",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "8",
+       "signal": "IN_1",
+       "function": "VIN_A, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "9",
+       "signal": "IN_2",
+       "function": "VIN_B, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "10",
+       "signal": "IN_3",
+       "function": "VIN_C, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "11",
+       "signal": "IN_33",
+       "function": "FIN_A w/pull-up",
+       "bus": ""
+      },
+      {
+       "cavity": "12",
+       "signal": "IN_34",
+       "function": "FIN_B w/pull-up",
+       "bus": ""
+      },
+      {
+       "cavity": "13",
+       "signal": "IN_35",
+       "function": "FIN_C w/pull-up",
+       "bus": ""
+      },
+      {
+       "cavity": "14",
+       "signal": "OUT_1",
+       "function": "COUT_A",
+       "bus": ""
+      },
+      {
+       "cavity": "15",
+       "signal": "OUT_2",
+       "function": "COUT_B",
+       "bus": ""
+      },
+      {
+       "cavity": "16",
+       "signal": "OUT_3",
+       "function": "COUT_C",
+       "bus": ""
+      },
+      {
+       "cavity": "17",
+       "signal": "CAN_H_1",
+       "function": "CAN high, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "18",
+       "signal": "CAN_H_2",
+       "function": "CAN high, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "19",
+       "signal": "CAN_H_3",
+       "function": "CAN high, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "20",
+       "signal": "ADDR_H",
+       "function": "IdTag, high side",
+       "bus": ""
+      },
+      {
+       "cavity": "21",
+       "signal": "NC",
+       "function": "No connect",
+       "bus": ""
+      },
+      {
+       "cavity": "22",
+       "signal": "NC",
+       "function": "No connect",
+       "bus": ""
+      },
+      {
+       "cavity": "23",
+       "signal": "VREFGND",
+       "function": "+5 Vdc supply GND",
+       "bus": ""
+      },
+      {
+       "cavity": "24",
+       "signal": "IN_4",
+       "function": "VIN_D, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "25",
+       "signal": "IN_5",
+       "function": "VIN_E, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "26",
+       "signal": "IN_6",
+       "function": "VIN_F, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "27",
+       "signal": "IN_36",
+       "function": "FIN_D w/pull-up",
+       "bus": ""
+      },
+      {
+       "cavity": "28",
+       "signal": "IN_37",
+       "function": "FIN_E w/pull-down",
+       "bus": ""
+      },
+      {
+       "cavity": "29",
+       "signal": "IN_38",
+       "function": "FIN_F w/pull-down",
+       "bus": ""
+      },
+      {
+       "cavity": "30",
+       "signal": "OUT_4",
+       "function": "COUT_D",
+       "bus": ""
+      },
+      {
+       "cavity": "31",
+       "signal": "OUT_5",
+       "function": "COUT_E",
+       "bus": ""
+      },
+      {
+       "cavity": "32",
+       "signal": "OUT_6",
+       "function": "COUT_F",
+       "bus": ""
+      },
+      {
+       "cavity": "33",
+       "signal": "ETHRD-",
+       "function": "Ethernet RD-",
+       "bus": ""
+      },
+      {
+       "cavity": "34",
+       "signal": "ETHTD-",
+       "function": "Ethernet TD-",
+       "bus": ""
+      },
+      {
+       "cavity": "35",
+       "signal": "VREFGND",
+       "function": "+5 Vdc supply GND",
+       "bus": ""
+      },
+      {
+       "cavity": "36",
+       "signal": "IN_7",
+       "function": "VIN_G, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "37",
+       "signal": "IN_29",
+       "function": "CIN_A",
+       "bus": ""
+      },
+      {
+       "cavity": "38",
+       "signal": "IN_27",
+       "function": "HVIN_A, type 2",
+       "bus": ""
+      },
+      {
+       "cavity": "39",
+       "signal": "OUT_11",
+       "function": "COUT_A RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "40",
+       "signal": "OUT_13",
+       "function": "COUT_B RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "41",
+       "signal": "OUT_15",
+       "function": "COUT_C RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "42",
+       "signal": "OUT_17",
+       "function": "COUT_D RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "43",
+       "signal": "OUT_19",
+       "function": "COUT_E RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "44",
+       "signal": "OUT_21",
+       "function": "COUT_F RET+",
+       "bus": ""
+      },
+      {
+       "cavity": "45",
+       "signal": "OUT_31a",
+       "function": "PWM_K",
+       "bus": ""
+      },
+      {
+       "cavity": "46",
+       "signal": "OUT_32a",
+       "function": "PWM_L",
+       "bus": ""
+      },
+      {
+       "cavity": "47",
+       "signal": "OUT_33a",
+       "function": "PWM_M",
+       "bus": ""
+      },
+      {
+       "cavity": "48",
+       "signal": "OUT_34a",
+       "function": "PWM_N",
+       "bus": ""
+      },
+      {
+       "cavity": "49",
+       "signal": "ETHRD+",
+       "function": "Ethernet RD+",
+       "bus": ""
+      },
+      {
+       "cavity": "50",
+       "signal": "ETHTD+",
+       "function": "Ethernet TD+",
+       "bus": ""
+      },
+      {
+       "cavity": "51",
+       "signal": "VREF+_B",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "52",
+       "signal": "IN_8",
+       "function": "VIN_H, type 1",
+       "bus": ""
+      },
+      {
+       "cavity": "53",
+       "signal": "IN_30",
+       "function": "CIN_B",
+       "bus": ""
+      },
+      {
+       "cavity": "54",
+       "signal": "IN_28",
+       "function": "HVIN_B, type 2",
+       "bus": ""
+      },
+      {
+       "cavity": "55",
+       "signal": "OUT_12",
+       "function": "COUT_A RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "56",
+       "signal": "OUT_14",
+       "function": "COUT_B RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "57",
+       "signal": "OUT_16",
+       "function": "COUT_C RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "58",
+       "signal": "OUT_18",
+       "function": "COUT_D RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "59",
+       "signal": "OUT_20",
+       "function": "COUT_E RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "60",
+       "signal": "OUT_22",
+       "function": "COUT_F RET-",
+       "bus": ""
+      },
+      {
+       "cavity": "61",
+       "signal": "OUT_31b",
+       "function": "PWM_K",
+       "bus": ""
+      },
+      {
+       "cavity": "62",
+       "signal": "OUT_32b",
+       "function": "PWM_L",
+       "bus": ""
+      },
+      {
+       "cavity": "63",
+       "signal": "OUT_33b",
+       "function": "PWM_M",
+       "bus": ""
+      },
+      {
+       "cavity": "64",
+       "signal": "OUT_34b",
+       "function": "PWM_N",
+       "bus": ""
+      },
+      {
+       "cavity": "65",
+       "signal": "+BAT",
+       "function": "Power supply 12/24 Vdc",
+       "bus": ""
+      },
+      {
+       "cavity": "66",
+       "signal": "-BAT",
+       "function": "Power supply GND",
+       "bus": ""
+      }
+     ],
+     "part": "20085114",
+     "side": "auto",
+     "variant": ""
+    },
+    {
+     "id": "d9091e65de",
+     "name": "C2",
+     "family": "Molex MX123",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "CAN-L_D",
+       "function": "CAN low, bus 4",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "CAN_L_E",
+       "function": "CAN low, bus 5",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "IN_9",
+       "function": "VIN-I",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "IN_10",
+       "function": "VIN-J",
+       "bus": ""
+      },
+      {
+       "cavity": "5",
+       "signal": "IN_11",
+       "function": "VIN-K",
+       "bus": ""
+      },
+      {
+       "cavity": "6",
+       "signal": "IN_12",
+       "function": "VIN-L",
+       "bus": ""
+      },
+      {
+       "cavity": "7",
+       "signal": "VREF+_A",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "8",
+       "signal": "VREF+_A",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "9",
+       "signal": "IN_39",
+       "function": "DIN-A",
+       "bus": ""
+      },
+      {
+       "cavity": "10",
+       "signal": "IN_40",
+       "function": "DIN-B",
+       "bus": ""
+      },
+      {
+       "cavity": "11",
+       "signal": "IN_41",
+       "function": "DIN-C",
+       "bus": ""
+      },
+      {
+       "cavity": "12",
+       "signal": "IN_42",
+       "function": "DIN-D",
+       "bus": ""
+      },
+      {
+       "cavity": "13",
+       "signal": "OUT_23",
+       "function": "COUT-G (LS+)*",
+       "bus": ""
+      },
+      {
+       "cavity": "14",
+       "signal": "OUT_25",
+       "function": "COUT-H (LS+)*",
+       "bus": ""
+      },
+      {
+       "cavity": "15",
+       "signal": "OUT_27",
+       "function": "COUT-I (LS+)*",
+       "bus": ""
+      },
+      {
+       "cavity": "16",
+       "signal": "OUT_29",
+       "function": "COUT-J (LS+)*",
+       "bus": ""
+      },
+      {
+       "cavity": "17",
+       "signal": "CAN_H_D",
+       "function": "CAN high, bus 4",
+       "bus": ""
+      },
+      {
+       "cavity": "18",
+       "signal": "CAN_H_E",
+       "function": "CAN high, bus 5",
+       "bus": ""
+      },
+      {
+       "cavity": "19",
+       "signal": "IN_13",
+       "function": "VIN-M",
+       "bus": ""
+      },
+      {
+       "cavity": "20",
+       "signal": "IN_14",
+       "function": "VIN-N",
+       "bus": ""
+      },
+      {
+       "cavity": "21",
+       "signal": "IN_15",
+       "function": "VIN-O",
+       "bus": ""
+      },
+      {
+       "cavity": "22",
+       "signal": "IN_16",
+       "function": "VIN-P",
+       "bus": ""
+      },
+      {
+       "cavity": "23",
+       "signal": "VREF-",
+       "function": "GND (+5 Vdc supply GND)",
+       "bus": ""
+      },
+      {
+       "cavity": "24",
+       "signal": "VREF-",
+       "function": "GND (+5 Vdc supply GND)",
+       "bus": ""
+      },
+      {
+       "cavity": "25",
+       "signal": "IN_43",
+       "function": "DIN-E",
+       "bus": ""
+      },
+      {
+       "cavity": "26",
+       "signal": "IN_44",
+       "function": "DIN-F",
+       "bus": ""
+      },
+      {
+       "cavity": "27",
+       "signal": "IN_45",
+       "function": "DIN-G",
+       "bus": ""
+      },
+      {
+       "cavity": "28",
+       "signal": "IN_46",
+       "function": "DIN-H",
+       "bus": ""
+      },
+      {
+       "cavity": "29",
+       "signal": "OUT_24",
+       "function": "COUT-G (LS-)*",
+       "bus": ""
+      },
+      {
+       "cavity": "30",
+       "signal": "OUT_26",
+       "function": "COUT-H (LS-)*",
+       "bus": ""
+      },
+      {
+       "cavity": "31",
+       "signal": "OUT_28",
+       "function": "COUT-I (LS-)*",
+       "bus": ""
+      },
+      {
+       "cavity": "32",
+       "signal": "OUT_30",
+       "function": "COUT-J (LS-)*",
+       "bus": ""
+      },
+      {
+       "cavity": "33",
+       "signal": "IN_31",
+       "function": "CIN-C",
+       "bus": ""
+      },
+      {
+       "cavity": "34",
+       "signal": "IN_17",
+       "function": "VIN-Q",
+       "bus": ""
+      },
+      {
+       "cavity": "35",
+       "signal": "IN_18",
+       "function": "VIN-R",
+       "bus": ""
+      },
+      {
+       "cavity": "36",
+       "signal": "IN_19",
+       "function": "VIN-S",
+       "bus": ""
+      },
+      {
+       "cavity": "37",
+       "signal": "IN_20",
+       "function": "VIN-T",
+       "bus": ""
+      },
+      {
+       "cavity": "38",
+       "signal": "IN_21",
+       "function": "VIN-U",
+       "bus": ""
+      },
+      {
+       "cavity": "39",
+       "signal": "VREF-",
+       "function": "GND (+5 Vdc supply GND)",
+       "bus": ""
+      },
+      {
+       "cavity": "40",
+       "signal": "VREF-",
+       "function": "GND (+5 Vdc supply GND)",
+       "bus": ""
+      },
+      {
+       "cavity": "41",
+       "signal": "IN_47",
+       "function": "DIN-I",
+       "bus": ""
+      },
+      {
+       "cavity": "42",
+       "signal": "IN_48",
+       "function": "DIN-J",
+       "bus": ""
+      },
+      {
+       "cavity": "43",
+       "signal": "OUT_39",
+       "function": "DOUT-AC (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "44",
+       "signal": "OUT_41",
+       "function": "DOUT-AE (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "45",
+       "signal": "OUT_43",
+       "function": "DOUT-AG (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "46",
+       "signal": "OUT_45",
+       "function": "DOUT-AI (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "47",
+       "signal": "OUT_7",
+       "function": "COUT-G (HS)*",
+       "bus": ""
+      },
+      {
+       "cavity": "48",
+       "signal": "OUT_8",
+       "function": "COUT-H (HS)*",
+       "bus": ""
+      },
+      {
+       "cavity": "49",
+       "signal": "OUT_35a",
+       "function": "PWM-O (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "50",
+       "signal": "OUT_36a",
+       "function": "PWM-P (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "51",
+       "signal": "OUT_37a",
+       "function": "PWM-Q (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "52",
+       "signal": "OUT_38a",
+       "function": "PWM-R (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "53",
+       "signal": "IN_32",
+       "function": "CIN-D",
+       "bus": ""
+      },
+      {
+       "cavity": "54",
+       "signal": "IN_22",
+       "function": "VIN-V",
+       "bus": ""
+      },
+      {
+       "cavity": "55",
+       "signal": "IN_23",
+       "function": "VIN-W",
+       "bus": ""
+      },
+      {
+       "cavity": "56",
+       "signal": "IN_24",
+       "function": "VIN-X",
+       "bus": ""
+      },
+      {
+       "cavity": "57",
+       "signal": "IN_25",
+       "function": "VIN-Y",
+       "bus": ""
+      },
+      {
+       "cavity": "58",
+       "signal": "IN_26",
+       "function": "VIN-Z",
+       "bus": ""
+      },
+      {
+       "cavity": "59",
+       "signal": "VREF+_B",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "60",
+       "signal": "VREF+_B",
+       "function": "+5 Vdc supply power",
+       "bus": ""
+      },
+      {
+       "cavity": "61",
+       "signal": "IN_49",
+       "function": "DIN-K",
+       "bus": ""
+      },
+      {
+       "cavity": "62",
+       "signal": "IN_50",
+       "function": "DIN-L",
+       "bus": ""
+      },
+      {
+       "cavity": "63",
+       "signal": "OUT_40",
+       "function": "DOUT-AD (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "64",
+       "signal": "OUT_42",
+       "function": "DOUT-AF (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "65",
+       "signal": "OUT_44",
+       "function": "DOUT-AH (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "66",
+       "signal": "OUT_46",
+       "function": "DOUT-AJ (LS)",
+       "bus": ""
+      },
+      {
+       "cavity": "67",
+       "signal": "OUT_9",
+       "function": "COUT-I (HS)*",
+       "bus": ""
+      },
+      {
+       "cavity": "68",
+       "signal": "OUT_10",
+       "function": "COUT-J (HS)*",
+       "bus": ""
+      },
+      {
+       "cavity": "69",
+       "signal": "OUT_35b",
+       "function": "PWM-O (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "70",
+       "signal": "OUT_36b",
+       "function": "PWM-P (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "71",
+       "signal": "OUT_37b",
+       "function": "PWM-Q (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "72",
+       "signal": "OUT_38b",
+       "function": "PWM-R (HS)",
+       "bus": ""
+      },
+      {
+       "cavity": "73",
+       "signal": "+BAT",
+       "function": "Power supply 12/24 Vdc",
+       "bus": ""
+      }
+     ],
+     "part": "20085115",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "",
+   "location": ""
+  },
+  {
+   "id": "c8fa58ad3b",
+   "name": "IQAN MD5-5",
+   "kind": "Display",
+   "connectors": [
+    {
+     "id": "df61482ed8",
+     "name": "C1",
+     "family": "Molex MX123",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "ETH1-TD-",
+       "function": "Ethernet 1 TD-",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "ETH1-RD-",
+       "function": "Ethernet 1 RD-",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "ETH2-TD-",
+       "function": "Ethernet 2 TD- (not available on MD5-5)",
+       "bus": ""
+      },
+      {
+       "cavity": "5",
+       "signal": "ETH2-RD-",
+       "function": "Ethernet 2 RD- (not available on MD5-5)",
+       "bus": ""
+      },
+      {
+       "cavity": "6",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "7",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "8",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "9",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "10",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "11",
+       "signal": "DOUT-B (LS)",
+       "function": "Digital output low side",
+       "bus": ""
+      },
+      {
+       "cavity": "12",
+       "signal": "-BAT",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "13",
+       "signal": "LWU",
+       "function": "Local Wakeup",
+       "bus": ""
+      },
+      {
+       "cavity": "14",
+       "signal": "KEY",
+       "function": "Key switch",
+       "bus": ""
+      },
+      {
+       "cavity": "15",
+       "signal": "ETH1-TD+",
+       "function": "Ethernet 1 TD+",
+       "bus": ""
+      },
+      {
+       "cavity": "16",
+       "signal": "ETH1-RD+",
+       "function": "Ethernet 1 RD+",
+       "bus": ""
+      },
+      {
+       "cavity": "17",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "18",
+       "signal": "ETH2-TD+",
+       "function": "Ethernet 2 TD+ (not available on MD5-5)",
+       "bus": ""
+      },
+      {
+       "cavity": "19",
+       "signal": "ETH2-RD+",
+       "function": "Ethernet 2 RD+ (not available on MD5-5)",
+       "bus": ""
+      },
+      {
+       "cavity": "20",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "21",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "22",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "23",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "24",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "25",
+       "signal": "DOUT-C (LS)",
+       "function": "Digital output low side",
+       "bus": ""
+      },
+      {
+       "cavity": "26",
+       "signal": "DOUT-A (HS 5V)",
+       "function": "+5 Vdc digital output",
+       "bus": ""
+      },
+      {
+       "cavity": "27",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "28",
+       "signal": "+RTC",
+       "function": "Real time clock",
+       "bus": ""
+      },
+      {
+       "cavity": "29",
+       "signal": "-BAT",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "30",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "31",
+       "signal": "ADDR-L",
+       "function": "Low side to address tag. Return (0V)",
+       "bus": ""
+      },
+      {
+       "cavity": "32",
+       "signal": "CAN-A-L",
+       "function": "CAN low, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "33",
+       "signal": "CAN-A-L",
+       "function": "CAN low, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "34",
+       "signal": "CAN-B-L",
+       "function": "CAN low, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "35",
+       "signal": "CAN-B-L",
+       "function": "CAN low, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "36",
+       "signal": "CAN-C-L",
+       "function": "CAN low, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "37",
+       "signal": "CAN-C-L",
+       "function": "CAN low, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "38",
+       "signal": "DIN-A",
+       "function": "Digital input A",
+       "bus": ""
+      },
+      {
+       "cavity": "39",
+       "signal": "DIN-B",
+       "function": "Digital input B",
+       "bus": ""
+      },
+      {
+       "cavity": "40",
+       "signal": "DIN-C",
+       "function": "Digital input C",
+       "bus": ""
+      },
+      {
+       "cavity": "41",
+       "signal": "DIN-D",
+       "function": "Digital input D",
+       "bus": ""
+      },
+      {
+       "cavity": "42",
+       "signal": "+BAT",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "43",
+       "signal": "-BAT",
+       "function": "Power supply",
+       "bus": ""
+      },
+      {
+       "cavity": "44",
+       "signal": "-",
+       "function": "Unused",
+       "bus": ""
+      },
+      {
+       "cavity": "45",
+       "signal": "ADDR-H",
+       "function": "High side to address tag. Sourcing +5V",
+       "bus": ""
+      },
+      {
+       "cavity": "46",
+       "signal": "CAN-A-H",
+       "function": "CAN high, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "47",
+       "signal": "CAN-A-H",
+       "function": "CAN high, bus 1",
+       "bus": ""
+      },
+      {
+       "cavity": "48",
+       "signal": "CAN-B-H",
+       "function": "CAN high, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "49",
+       "signal": "CAN-B-H",
+       "function": "CAN high, bus 2",
+       "bus": ""
+      },
+      {
+       "cavity": "50",
+       "signal": "CAN-C-H",
+       "function": "CAN high, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "51",
+       "signal": "CAN-C-H",
+       "function": "CAN high, bus 3",
+       "bus": ""
+      },
+      {
+       "cavity": "52",
+       "signal": "DIN-E",
+       "function": "Digital input E",
+       "bus": ""
+      },
+      {
+       "cavity": "53",
+       "signal": "DIN-F",
+       "function": "Digital input F",
+       "bus": ""
+      },
+      {
+       "cavity": "54",
+       "signal": "DIN-G",
+       "function": "Digital input G",
+       "bus": ""
+      },
+      {
+       "cavity": "55",
+       "signal": "DIN-H",
+       "function": "Digital input H",
+       "bus": ""
+      },
+      {
+       "cavity": "56",
+       "signal": "+BAT",
+       "function": "Power supply",
+       "bus": ""
+      }
+     ],
+     "part": "Molex 34576-0703",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "Main Display",
+   "location": ""
+  },
+  {
+   "id": "c9909ea541",
+   "name": "IQAN UTS",
+   "kind": "Sensor",
+   "connectors": [
+    {
+     "id": "f2846e85b9",
+     "name": "Arm UTS",
+     "family": "Deutsch DT",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "+BAT",
+       "function": "+12V",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "GND",
+       "function": "-12V",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "CAN-L",
+       "function": "CAN low",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "CAN-H",
+       "function": "CAN high",
+       "bus": ""
+      }
+     ],
+     "part": "DT04-4P",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "Arm UTS",
+   "location": ""
+  }
+ ]
+}
