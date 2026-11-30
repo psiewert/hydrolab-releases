@@ -1,7 +1,7 @@
 {
  "format": "hydrolab-wiring-components",
  "version": 1,
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "connector_parts": [
   {
    "family": "Molex MX123",
@@ -1477,6 +1477,66 @@
    "notes": "",
    "rating": "",
    "description": "Arm UTS",
+   "location": ""
+  },
+  {
+   "id": "e2b896ca00",
+   "name": "IQAN-LC5-C01-U2",
+   "kind": "Switch / joystick",
+   "connectors": [
+    {
+     "id": "53cb6a675f",
+     "name": "Left Joystick",
+     "family": "Deutsch DT",
+     "gender": "Receptacle",
+     "pins": [
+      {
+       "cavity": "1",
+       "signal": "",
+       "function": "",
+       "bus": ""
+      },
+      {
+       "cavity": "2",
+       "signal": "CAN_D_L",
+       "function": "CAN low",
+       "bus": ""
+      },
+      {
+       "cavity": "3",
+       "signal": "",
+       "function": "",
+       "bus": ""
+      },
+      {
+       "cavity": "4",
+       "signal": "",
+       "function": "",
+       "bus": ""
+      },
+      {
+       "cavity": "5",
+       "signal": "CAN_D_H",
+       "function": "CAN high",
+       "bus": ""
+      },
+      {
+       "cavity": "6",
+       "signal": "",
+       "function": "",
+       "bus": ""
+      }
+     ],
+     "part": "DT04-6P",
+     "side": "auto",
+     "variant": ""
+    }
+   ],
+   "x": null,
+   "y": null,
+   "notes": "",
+   "rating": "",
+   "description": "Left Joystick",
    "location": ""
   }
  ]
